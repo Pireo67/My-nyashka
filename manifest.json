@@ -1,0 +1,123 @@
+{
+"@context": "http://iiif.io/api/presentation/2/context.json",
+"@id": "https://pireo67.github.io/My-nyashka/manifest.json",
+"@type": "sc:Manifest",
+"label": "ГАРФ Ф. 5325, оп. 9, д. 223",
+"description": "Манифест для документов с GitHub Pages",
+"viewingDirection": "left-to-right",
+"viewingHint": "paged",
+"sequences": [
+{
+"@id": "https://pireo67.github.io/My-nyashka/sequence/normal",
+"@type": "sc:Sequence",
+"label": "Последовательность страниц",
+"canvases": [
+{
+"@id": "https://pireo67.github.io/My-nyashka/canvas/p1",
+"@type": "sc:Canvas",
+"label": "Лист 25",
+"width": 3042,
+"height": 4968,
+"images": [
+{
+"@type": "oa:Annotation",
+"motivation": "sc:painting",
+"resource": {
+"@id": "https://pireo67.github.io/My-nyashka/ГАРФ_5325_9_223_30_25.jpg",
+"@type": "dctypes:Image",
+"format": "image/jpeg",
+"width": 3042,
+"height": 4968
+},
+"on": "https://pireo67.github.io/My-nyashka/canvas/p1"
+}
+]
+},
+{
+"@id": "https://pireo67.github.io/My-nyashka/canvas/p2",
+"@type": "sc:Canvas",
+"label": "Лист 26",
+"width": 3107,
+"height": 5308,
+"images": [
+{
+"@type": "oa:Annotation",
+"motivation": "sc:painting",
+"resource": {
+"@id": "https://pireo67.github.io/My-nyashka/ГАРФ_5325_9_223_30_26.jpg",
+"@type": "dctypes:Image",
+"format": "image/jpeg",
+"width": 3107,
+"height": 5308
+},
+"on": "https://pireo67.github.io/My-nyashka/canvas/p2"
+}
+]
+},
+{
+"@id": "https://pireo67.github.io/My-nyashka/canvas/p3",
+"@type": "sc:Canvas",
+"label": "Лист 28",
+"width": 3150,
+"height": 5167,
+"images": [
+{
+"@type": "oa:Annotation",
+"motivation": "sc:painting",
+"resource": {
+"@id": "https://pireo67.github.io/My-nyashka/ГАРФ_5325_9_223_30_28.jpg",
+"@type": "dctypes:Image",
+"format": "image/jpeg",
+"width": 3150,
+"height": 5167
+},
+"on": "https://pireo67.github.io/My-nyashka/canvas/p3"
+}
+]
+},
+{
+"@id": "https://pireo67.github.io/My-nyashka/canvas/p4",
+"@type": "sc:Canvas",
+"label": "Лист 29",
+"width": 3073,
+"height": 4911,
+"images": [
+{
+"@type": "oa:Annotation",
+"motivation": "sc:painting",
+"resource": {
+"@id": "https://pireo67.github.io/My-nyashka/ГАРФ_5325_9_223_30_29.jpg",
+"@type": "dctypes:Image",
+"format": "image/jpeg",
+"width": 3073,
+"height": 4911
+},
+"on": "https://pireo67.github.io/My-nyashka/canvas/p4"
+}
+]
+},
+{
+"@id": "https://pireo67.github.io/My-nyashka/canvas/p5",
+"@type": "sc:Canvas",
+"label": "Лист 30",
+"width": 3139,
+"height": 5149,
+"images": [
+{
+"@type": "oa:Annotation",
+"motivation": "sc:painting",
+"resource": {
+"@id": "https://pireo67.github.io/My-nyashka/ГАРФ_5325_9_223_30_30.jpg",
+"@type": "dctypes:Image",
+"format": "image/jpeg",
+"width": 3139,
+"height": 5149
+},
+"on": "https://pireo67.github.io/My-nyashka/canvas/p5"
+}
+]
+}
+]
+}
+]
+}
